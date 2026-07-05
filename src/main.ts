@@ -73,7 +73,8 @@ type PickWhereValue<T, K extends keyof T> = {
 };
 type OptionalConditions = { a?: string; b?: number };
 let pickedFromOptional: PickWhereValue<OptionalConditions, 'a' | 'b'>;
-pickedFromOptional = {};
+// PickWhereValue makes the picked keys required (-?), so both must be present.
+pickedFromOptional = { a: 'a', b: 1 };
 llog(pickedFromOptional);
 // Now how do you do this based on value.
 const whereOptional: OptionalConditions = { a: 'xyz', b: 21 };
@@ -97,7 +98,9 @@ function call(): Apple {
   const a: Apple = Fail('failed apple');
   const b: Boy = Fail('failed boy');
   if (b.isFail()) {
-    return b;
+    // A Boy failure carries a different success-type parameter than an Apple,
+    // so rebuild the failure with the error value to produce a real Apple.
+    return Fail(b.fail());
   }
   return a;
 }

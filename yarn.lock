@@ -6974,10 +6974,10 @@ typedoc@^0.19.0:
     shelljs "^0.8.4"
     typedoc-default-themes "^0.11.4"
 
-typescript@^4.0.2:
-  version "4.2.4"
-  resolved "https://pkgs.dev.azure.com/elli-eco/_packaging/elli-eco/npm/registry/typescript/-/typescript-4.2.4.tgz#8610b59747de028fda898a8aef0e103f156d0961"
-  integrity sha1-hhC1l0feAo/aiYqK7w4QPxVtCWE=
+typescript@^6.0.0:
+  version "6.0.3"
+  resolved "https://pkgs.dev.azure.com/elli-eco/_packaging/elli-eco/npm/registry/typescript/-/typescript-6.0.3.tgz#90251dc007916e972786cb94d74d15b185577d21"
+  integrity sha1-kCUdwAeRbpcnhsuU100VsYVXfSE=
 
 uglify-js@^3.1.4:
   version "3.13.6"
